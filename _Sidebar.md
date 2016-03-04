@@ -1,11 +1,13 @@
 #Quick Reference Guide
 ---
 
-Cue ; Given word
+Cue ; Given word 
 
-Target ; Destination word
+Target ; Destination word 
 
-Asc ; association
+Asc ; Association 
+
+AI ; Artificial Intelligence 
 
 FSG ; Forward Cue-to-Target Strength
 
