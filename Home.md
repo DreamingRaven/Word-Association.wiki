@@ -18,6 +18,7 @@ Every appendix has its own formatting, the individual formats for the appendixes
 Our derived appendix (below), concatenating the most relevant information from the appendixes above, containing the new learnt words, gained over time.
  
  * [G Appendix](https://github.com/DreamingRaven/Word-Association/wiki/G%20Appendix) Derived appendix.
+
 ## Inference:
 ---
 
