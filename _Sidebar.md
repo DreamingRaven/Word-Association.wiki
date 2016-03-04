@@ -1,25 +1,26 @@
-#testing sidebar, don't mind me.testing sidebar, don't mind me.
-***
-
-##testing sidebar, don't mind me.testing sidebar, don't mind me.
+#Quick Reference Guide
 ---
 
-###testing sidebar, don't mind me.testing sidebar, don't mind me.
+FSG ; Forward Cue-to-Target Strength
 
+BSG ; Backward Target-to-Cue Strength
 
-testing sidebar, don't mind me.testing sidebar, don't mind me.
+MSG ; Mediated Strength
 
+OSG ; Overlapping Associate Strength (similar asc between words)
 
-testing sidebar, don't mind me.testing sidebar, don't mind me.
+QSS ; Cue: Set Size
 
+TSS ; Target: Set Size
 
-testing sidebar, don't mind me.testing sidebar, don't mind me.
+QFR ; Cue: Frequency
 
+TFR ; Target: Frequency
 
-testing sidebar, don't mind me.testing sidebar, don't mind me.
+QMC ; Cue: Mean Connectivity Among its Associates
 
+TMC ; Target: Mean Connectivity Among its Associates
 
-testing sidebar, don't mind me.testing sidebar, don't mind me.
+QUC ; Cue: Use Code
 
-
-testing sidebar, don't mind me.testing sidebar, don't mind me.
+TUC ; Target: Use Code
