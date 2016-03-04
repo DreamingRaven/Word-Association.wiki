@@ -2,7 +2,7 @@
 
 ## Introduction:
 ---
-Brief in progress wiki of our free word association AI/ algorithm.
+Brief in progress wiki of our, 'free (word) association', AI/ algorithm.
 
 ## Database:
 ---
