@@ -1,6 +1,12 @@
 #Quick Reference Guide
 ---
 
+Cue ; Given word
+
+Target ; Destination word
+
+Asc ; association
+
 FSG ; Forward Cue-to-Target Strength
 
 BSG ; Backward Target-to-Cue Strength
