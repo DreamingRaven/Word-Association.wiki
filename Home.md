@@ -6,14 +6,18 @@ Brief in progress wiki of our, 'free (word) association', AI/ algorithm.
 
 ## Database:
 ---
-Every appendix has its own formatting, the individual formats for the appendixes can be found below:
+Every appendix has its own formatting, the individual formats for the appendixes can be found below. They originated from the UoSF in the sources below:
+
 * [A Appendix](https://github.com/DreamingRaven/Word-Association/wiki/A%20Appendix) Cue, Target, norm, related information.
 * [B Appendix](https://github.com/DreamingRaven/Word-Association/wiki/B%20Appendix)   Differentley formated version of above.
 * [C Appendix](https://github.com/DreamingRaven/Word-Association/wiki/C%20Appendix)   Matrix version with back and forwards asc.
 * [D Appendix](https://github.com/DreamingRaven/Word-Association/wiki/D%20Appendix)   Idiosyncratic relations (hot, cold).
 * [E Appendix](https://github.com/DreamingRaven/Word-Association/wiki/E%20Appendix)   Accessibility index (how easily a word is asc).
 * [F Appendix](https://github.com/DreamingRaven/Word-Association/wiki/F%20Appendix)   Rhyme, fragment cues (BALL, BA-- , -ALL).
+
+Our derived appendix (below), concatenating the most relevant information from the appendixes above, containing the new learnt words, gained over time.
  
+ * [G Appendix](https://github.com/DreamingRaven/Word-Association/wiki/G%20Appendix) Derived appendix.
 ## Inference:
 ---
 
