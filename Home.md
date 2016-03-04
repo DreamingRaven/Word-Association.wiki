@@ -25,21 +25,6 @@ Our derived appendix (below), concatenating the most relevant information from t
 ## UI:
 ---
 
-## Quick Ref:
----
--   FSG  ;   Forward Cue-to-Target Strength
--   BSG  ;   Backward Target-to-Cue Strength
--   MSG  ;   Mediated Strength
--   OSG  ;   Overlapping Associate Strength (similar asc between words)
--   QSS  ;   Cue:    Set Size
--   TSS  ;   Target: Set Size
--   QFR  ;   Cue:    Frequency
--   TFR  ;   Target: Frequency
--   QMC  ;   Cue:    Mean Connectivity Among its Associates
--   TMC  ;   Target: Mean Connectivity Among its Associates
--   QUC  ;   Cue:    Use Code
--   TUC  ;   Target: Use Code
-
 ## Sources:
 ---
 Nelson, D. L., McEvoy, C. L., and Schreiber, T. A. (1998) 
