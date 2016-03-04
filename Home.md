@@ -2,9 +2,20 @@
 
 ## Introduction:
 ---
+Brief in progress wiki of our free word association AI/ algorithm.
+
 ## Database:
 ---
+Every appendix has its own formatting, the individual formats for the appendixes can be found below:
+* A Appendix
+* B Appendix
+* C Appendix
+* D Appendix
+* E Appendix
+* F Appendix
+ 
 ## Inference:
 ---
+
 ## UI:
 ---
