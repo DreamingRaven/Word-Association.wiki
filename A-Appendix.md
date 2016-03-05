@@ -14,15 +14,15 @@
 ##Break Down
 ---
 
-* [0], CUE, = Starting word or initial word you are working from. => (AARDVARK)
+* [0], `CUE`, = Starting word or initial word you are working from. => `(AARDVARK)`
 
-* [1], TARGET, = Goal word, or word you are considering heading towards. => (ANIMAL)
+* [1], `TARGET`, = Goal word, or word you are considering heading towards. => `(ANIMAL)`
 
-* [2], NORMED?, = Is the data normalised between several groups? => (YES)
+* [2], `NORMED?`, = Is the data normalised between several groups? => `(YES)`
 
-* [3], \#G, = Amount of participants that had specific CUE. => (152)
+* [3], `\#G`, = Amount of participants that had specific CUE. => `(152)`
 
-* [4], \#P, = Amount of participants that had CUE and gave Target response. => (49)
+* [4], `\#P`, = Amount of participants that had CUE and gave Target response. => `(49)`
 
 * [5], FSG, 
 
