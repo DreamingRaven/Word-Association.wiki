@@ -19,6 +19,20 @@ Our derived appendix (below), concatenating the most relevant information from t
  
  * [G Appendix](https://github.com/DreamingRaven/Word-Association/wiki/G%20Appendix) Derived appendix.
 
+We read these files through our File class. File has two pieces of data:
+
+* `Char* m_fN;`
+
+** Character pointer member_fileName.
+
+`#include <vector> // header so vectors can be used`
+
+* `std::vector< std::vector<char*> > m_fD;`
+
+** vector of type ( vector of type (char*) ) called member_fileData. Creating a dynamic jagged array for passing our file data,.
+
+we chose these two data types as abstracting files we required only these two pieces of information. The name of the file (or directory) and the data which is stored within it. We could then pass this data to our "Concept" class through calls to specific cues. 
+
 ## Inference:
 ---
 
