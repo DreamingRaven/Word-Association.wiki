@@ -33,14 +33,14 @@ We read these files through our File class. File has two pieces of data:
 
 we chose these two data types as abstracting files we required only these two pieces of information. The name of the file (or directory) and the data which is stored within it. We could then pass this data to our "Concept" class through calls to specific cues. 
 
-## Structure:
+## Class Structure:
 ---
 
-[File.h](https://github.com/DreamingRaven/Word-Association/wiki/File)
+[File.h](https://github.com/DreamingRaven/Word-Association/wiki/File), our class for dealing with file data reading and writing.
 
-[Concept.h](https://github.com/DreamingRaven/Word-Association/wiki/Concept)
+[Concept.h](https://github.com/DreamingRaven/Word-Association/wiki/Concept), our class for dealing with concepts, where they are digested and warped from persona class.
 
-[Persona.h](https://github.com/DreamingRaven/Word-Association/wiki/Persona)
+[Persona.h](https://github.com/DreamingRaven/Word-Association/wiki/Persona), our class dealing with choosing and warping of concepts to suit persona's.
 
 
 ## UI:
