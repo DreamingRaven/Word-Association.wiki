@@ -1,26 +1,13 @@
-#ADT Specification "File"
+#File Overview
 ---
 
-F - an ADT representing the set of Files, {([C],[C])}
+mainFunctions:
 
-C - the set of English characters used in the files, {values of c where c is A-Z and a-z and 0-9 and . and ,}
+get/setData(&t_conceptData) // removed type decleration for readability
+t_conceptData getData() // overloaded
 
-##Operations
----
-create(regenG): bob -> F
+where:
 
-create(c): bob -> F
-
-create(): bob -> F
-
-destroy: F -> bob
-
-init: F -> F'
-
-readFile: FxFile -> F'
-
-writeFile: F -> File
-
-getConcept([c]): F -> [c]x[c]x[c]
-
-setConcept([c]): [c]x[c]x[c] -> F
+std::vector<std::vector<std::string> > t_conceptData;
+t_conceptData[0] = {"AARDVARK", "ANIMAL", "ANT", "ANTEATER", "PINK PANTHER", "MUSIC", "NOSE"};
+t_conceptData[1] = {"152", "49", "30", "9", "4", "3", "3"}; // note these are std::string s not ints.
