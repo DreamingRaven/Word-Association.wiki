@@ -4,7 +4,7 @@
 ###mainFunctions:
 ---
 
-`get/setData(&t_conceptData); // removed type decleration for readability`
+`getData` or `setData(&t_conceptData); // removed type decleration for readability`
 
 `t_conceptData getData(); // overloaded`
 
