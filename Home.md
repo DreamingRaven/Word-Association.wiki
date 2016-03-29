@@ -45,6 +45,9 @@ we chose these two data types as abstracting files we required only these two pi
 
 ## UI:
 ---
+Login Page -- The user will be able to log in using their own personal information, this includes name age and gender and also their occupation. This information will then be passed to the main UI for the game to allow both the user and AI so see who they are playing against.
+
+Main UI for Game -- The second main page follows from the login page, which contains all the games functions, such as the list of words that both the player and AI has previously used, aswell as a timer for the length of the game, and also a counter which tracks how many words have been used within the current game.
 
 ## Sources:
 ---
