@@ -19,6 +19,11 @@ The constructor takes the source word and a created [File](https://github.com/Dr
 
 *Note: the variable `wordCount` can be used to loop calling `getWordData` for each word/frequency pair in the vector.*
 
+    for (int Count = 1; Count < conceptObject.wordCount; Count++)
+	{
+		conceptObject.getWordData(Count,stringPointer,floatPointer);
+	}
+
 ##Variables
 
 ###int wordCount
