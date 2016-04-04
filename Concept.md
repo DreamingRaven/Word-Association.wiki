@@ -15,7 +15,10 @@ The constructor takes the source word and a created [File](https://github.com/Dr
 
 ###getWordData
      objectName.getWordData(int index, std::string* word, float* fsg)
-`getWordData` fills the provided string and float pointers with the word and link strength of the word that is in position `index` of the vector. 
+`getWordData` fills the provided string and float pointers with the word and link strength of the word that is in position `index` of the vector.
+*Note: as index 0 is the source word, index should start at 1 - an index of 0 returns the source word and an FSG of 1.*
+
+ If an index is passed into `getWordData` that is higher than the length of the vector, or below 1, the pointers are not written to.
 
 *Note: the variable `wordCount` can be used to loop calling `getWordData` for each word/frequency pair in the vector.*
 
